@@ -48,6 +48,10 @@
     flex-shrink: 0;
     overflow: hidden;
     pointer-events: none;
+    @media (max-width: 450px) {
+      max-height: 520px;
+    }
+
     @media (max-width: 375px) {
       max-height: 472px;
     }

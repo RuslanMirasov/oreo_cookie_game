@@ -41,16 +41,9 @@
   -webkit-tap-highlight-color: transparent;
 }
 
-html {
-  height: 100%;
-}
-
 body {
   display: flex;
   flex-direction: column;
-  -ms-scroll-chaining: chained;
-      overscroll-behavior: auto;
-  -webkit-overflow-scrolling: auto;
   position: relative;
   width: 100%;
   height: 100%;
@@ -66,8 +59,7 @@ body {
 
 html,
 body {
-  -ms-scroll-chaining: chained;
-      overscroll-behavior: auto;
+  height: 100%;
 }
 
 img {
@@ -374,6 +366,11 @@ menu {
   flex-shrink: 0;
   overflow: hidden;
   pointer-events: none;
+}
+@media (max-width: 450px) {
+  .hero .hero__image {
+    max-height: 520px;
+  }
 }
 @media (max-width: 375px) {
   .hero .hero__image {
