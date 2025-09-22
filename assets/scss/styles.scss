@@ -1,0 +1,11 @@
+:root {
+  --black: 'pluto-black', system-ui, -apple-system;
+  --regular: 'geologica-regular', system-ui, -apple-system;
+
+  --bg: #ffffff;
+  --color: #ffffff;
+  --blue: #0047d9;
+}
+
+@import 'fonts';
+@import 'reset';
