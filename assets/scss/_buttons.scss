@@ -1,0 +1,33 @@
+.buttons {
+  display: flex;
+  position: relative;
+  width: 100%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  gap: 20px;
+}
+
+.button {
+  display: flex;
+  position: relative;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  min-height: 42px;
+  background: #fff;
+  color: var(--blue);
+  border-radius: 42px;
+  font-family: var(--black);
+  font-size: 24px;
+  line-height: 1;
+
+  &.button--dark {
+    min-height: 38px;
+    background: rgba(255, 255, 255, 0.3);
+    color: #fff;
+    font-size: 20px;
+  }
+}

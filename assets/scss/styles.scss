@@ -5,7 +5,13 @@
   --bg: #ffffff;
   --color: #ffffff;
   --blue: #0047d9;
+  --blue-dark: #0029a3;
 }
 
 @import 'fonts';
 @import 'reset';
+@import 'preloader';
+@import 'header';
+@import 'buttons';
+@import 'section__hero';
+@import 'game';

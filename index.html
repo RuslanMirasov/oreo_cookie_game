@@ -22,9 +22,47 @@
       </div>
     </div>
 
+    <header class="header">
+      <div class="header__content">
+        <img src="./assets/img/logo.svg" alt="Oreo" class="logo" />
+      </div>
+    </header>
+
     <main class="main">
-      <h1 class="title">Заголовок</h1>
-      <p>Сможешь дотянуться до&nbsp;небес? Клади печеньки одну за&nbsp;другой и&nbsp;построй свою башню из&nbsp;печенья!</p>
+      <!--HERO-->
+      <section class="hero" data-hero>
+        <div class="hero__text">
+          <p>Сможешь дотянуться до&nbsp;небес? Клади печеньки одну за другой и&nbsp;построй свою башню из&nbsp;печенья!</p>
+          <div class="buttons">
+            <a href="./game.html" class="button">СТАРТ</a>
+            <button type="button" class="button button--dark" data-rules-btn>Правила</button>
+          </div>
+        </div>
+        <div class="hero__image">
+          <img src="./assets/img/cookies.webp" alt="Oreo" />
+        </div>
+      </section>
+
+      <!--RULES-->
+      <section class="rules hidden" data-rules>
+        <ul class="rules__list">
+          <li>
+            <span>1</span>
+            <p>Клади печеньки друг&nbsp;на&nbsp;друга, чтобы башня росла выше</p>
+          </li>
+          <li>
+            <span>2</span>
+            <p>Чем точнее попадание, тем устойчивее башня</p>
+          </li>
+          <li>
+            <span>3</span>
+            <p>Если ты промахнулся, игра заканчивается</p>
+          </li>
+        </ul>
+        <div class="buttons">
+          <a href="./game.html" class="button">ИГРАТЬ</a>
+        </div>
+      </section>
     </main>
 
     <script src="./assets/js/scripts.js" type="module"></script>

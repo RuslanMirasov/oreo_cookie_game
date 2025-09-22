@@ -79,3 +79,20 @@ ul,
 menu {
   list-style: none;
 }
+
+.main {
+  display: flex;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  max-width: 414px;
+  margin: 0 auto;
+  height: 100%;
+  min-height: 630px;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  align-content: center;
+  padding: 30px 26px;
+  z-index: 2;
+}
